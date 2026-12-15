@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Жизнь как игра — клуб Таси о привычках, энергии и своих правилах</title>
+  <meta name="description" content="Авторский проект Таси о мышлении, привычках, движении и жизни, которая нравится. Закрытый клуб, индивидуальное сопровождение и бесплатный канал — без гонки за идеальностью." />
+
+  <!-- Превью при шаринге в Telegram. Когда появится домен — впиши абсолютный URL в og:image -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Жизнь как игра — не пытайся пройти жизнь идеально. Играй по-своему" />
+  <meta property="og:description" content="Клуб о привычках, энергии и своих правилах. Первый поток — 1–31 января." />
+  <meta property="og:image" content="assets/img/hero.jpg" />
+
+  <!-- ===== РЕДАКТИРУЕМЫЕ НАСТРОЙКИ: ссылки лежат в одном месте ===== -->
+  <!-- Личка для продаж:  https://t.me/tasia_kr                      -->
+  <!-- Открытый канал:    https://t.me/tasiakr                      -->
+  <!-- Instagram:         https://www.instagram.com/tasia_kr        -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Manrope:wght@400;500;600;700;800&family=Caveat:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%23FFD12E'/><text x='50' y='66' font-size='52' text-anchor='middle'>✦</text></svg>" />
+</head>
+<body>
+
+  <!-- ============ ШАПКА ============ -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#top" class="logo">
+        <span class="logo__mark">✦</span>
+        <span class="logo__text">Жизнь как игра</span>
+      </a>
+      <nav class="nav">
+        <a href="#philosophy">Философия</a>
+        <a href="#club">Клуб</a>
+        <a href="#author">Обо мне</a>
+        <a href="#formats">Форматы</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="https://t.me/tasia_kr" target="_blank" rel="noopener" class="btn btn--yellow btn--sm header__cta">
+        Вступить в клуб
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ БЛОК 1. ПЕРВЫЙ ЭКРАН ============ -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="hero__eyebrow reveal">
+            <span class="chip chip--start">● start</span> авторский проект Таси · Красная Поляна
+          </p>
+          <h1 class="hero__title reveal">
+            Не&nbsp;пытайся пройти жизнь идеально. <em>Играй по-своему.</em>
+          </h1>
+          <p class="hero__sub reveal">
+            Пространство для тех, кто хочет больше энергии, осознанности и&nbsp;интереса
+            к&nbsp;каждому дню. Исследуем привычки, движение, мышление и&nbsp;маленькие
+            действия, которые постепенно меняют повседневность.
+          </p>
+          <div class="hero__cta reveal">
+            <a href="https://t.me/tasia_kr" target="_blank" rel="noopener" class="btn btn--yellow btn--lg">
+              Вступить в клуб <span class="btn__arrow">→</span>
+            </a>
+            <a href="#formats" class="btn btn--ghost btn--lg">
+              Посмотреть форматы
+            </a>
+          </div>
+          <p class="hero__note reveal">
+            Без гонки за идеальностью. Без необходимости всё успевать.
+            С&nbsp;любопытством к&nbsp;себе и&nbsp;своей жизни.
+          </p>
+        </div>
+
+        <div class="hero__visual reveal">
+          <figure class="hero__photo">
+            <img src="assets/img/hero.jpg" alt="Тася стоит с раскинутыми руками на смотровой площадке в горах на закате" />
+          </figure>
+          <div class="hero__badge hero__badge--1 float-anim">
+            <span class="hero__badge-ico">🏔</span> уровень: горы
+          </div>
+          <div class="hero__badge hero__badge--2 float-anim-2">
+            <span class="hero__badge-ico">☀️</span> зарядка каждое утро
+          </div>
+          <div class="hero__badge hero__badge--3 float-anim">
+            <span class="hero__badge-ico">✦</span> следующий ход — твой
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ БЕГУЩАЯ СТРОКА ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>движение ✦ привычки ✦ мышление ✦ энергия ✦ осознанность ✦ вдохновение ✦ маленькие победы ✦ свои правила ✦ </span><span>движение ✦ привычки ✦ мышление ✦ энергия ✦ осознанность ✦ вдохновение ✦ маленькие победы ✦ свои правила ✦ </span>
+      </div>
+    </div>
+
+    <!-- ============ БЛОК 2. ФИЛОСОФИЯ ============ -->
+    <section class="philosophy section" id="philosophy">
+      <div class="container">
+        <p class="section__num reveal">01 — философия</p>
+        <h2 class="section__title reveal">
+          А&nbsp;что, если перестать воспринимать жизнь как <em>экзамен</em>?
+        </h2>
+        <div class="philosophy__grid">
+          <div class="philosophy__text reveal">
+            <p>
+              Жизнь не&nbsp;обязана быть бесконечной гонкой за&nbsp;идеальной версией себя.
+              В&nbsp;ней можно пробовать, ошибаться, менять планы, открывать новые стороны
+              себя и&nbsp;выбирать собственный маршрут.
+            </p>
+            <p>
+              В&nbsp;игре бывают разные уровни, неожиданные повороты и&nbsp;сложные этапы.
+              Не&nbsp;всё зависит от&nbsp;нас — но&nbsp;мы&nbsp;можем учиться выбирать своё
+              отношение к&nbsp;происходящему и&nbsp;следующий шаг.
+            </p>
+            <p class="handwritten">
+              Не обязательно контролировать всю игру. Важно научиться делать следующий ход.
+            </p>
+            <a href="https://t.me/tasiakr" target="_blank" rel="noopener" class="link-arrow">
+              Читать открытый канал <span>→</span>
+            </a>
+          </div>
+          <figure class="philosophy__photo reveal">
+            <img src="assets/img/stretch-wide.jpg" alt="Растяжка на свежем воздухе на фоне гор" />
+            <figcaption>движение — тоже часть игры</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ БЛОК 3. ДЛЯ КОГО ============ -->
+    <section class="for-whom section section--tint">
+      <div class="container">
+        <p class="section__num reveal">02 — для кого</p>
+        <h2 class="section__title reveal">Узнаёшь себя?</h2>
+        <p class="section__lead reveal">
+          Здесь не&nbsp;нужно быть идеальным. Достаточно быть любопытным к&nbsp;себе
+          и&nbsp;готовым попробовать.
+        </p>
+        <div class="cards-6">
+          <div class="card-pain reveal"><span class="card-pain__mark">✦</span>Хочется больше энергии и&nbsp;движения</div>
+          <div class="card-pain reveal"><span class="card-pain__mark">✦</span>Сложно выделять время на&nbsp;себя</div>
+          <div class="card-pain reveal"><span class="card-pain__mark">✦</span>Хочется наладить сон и&nbsp;утренние привычки</div>
+          <div class="card-pain reveal"><span class="card-pain__mark">✦</span>Хочется больше успевать без постоянной гонки</div>
+          <div class="card-pain reveal"><span class="card-pain__mark">✦</span>Хочется перемен, но&nbsp;непонятно, с&nbsp;чего начать</div>
+          <div class="card-pain reveal"><span class="card-pain__mark">✦</span>Нужны вдохновение и&nbsp;новый взгляд на&nbsp;повседневность</div>
+        </div>
+        <p class="for-whom__after reveal">
+          Если хотя бы один пункт отозвался — ты&nbsp;в&nbsp;правильном месте.
+          Маленькие действия. Большие перемены.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ БЛОК 4. ЧТО ВНУТРИ КЛУБА ============ -->
+    <section class="club section section--dark" id="club">
+      <div class="container">
+        <p class="section__num section__num--light reveal">03 — закрытый клуб</p>
+        <h2 class="section__title reveal">Что внутри <em>«Жизни как игра»</em></h2>
+        <p class="section__lead section__lead--light reveal">
+          Это не&nbsp;просто канал с&nbsp;файлами, а&nbsp;организованная среда, которая помогает
+          регулярно уделять внимание себе и&nbsp;пробовать новые подходы к&nbsp;повседневной жизни.
+        </p>
+
+        <div class="club__grid">
+          <div class="club-card club-card--img reveal">
+            <img src="assets/img/handstand.jpg" alt="Тася осваивает стойку на руках дома" />
+            <span class="club-card__num">01</span>
+            <h3>Движение и&nbsp;энергия</h3>
+            <p>Утренние зарядки, короткие комплексы для дома, мягкая растяжка и&nbsp;идеи, как добавить движение в&nbsp;обычный день.</p>
+          </div>
+          <div class="club-card reveal">
+            <span class="club-card__num">02</span>
+            <h3>Мышление и&nbsp;личные истории</h3>
+            <p>Авторские аудио и&nbsp;подкасты, размышления о&nbsp;переменах, страхах и&nbsp;мотивации, вопросы для рефлексии.</p>
+          </div>
+          <div class="club-card club-card--img reveal">
+            <img src="assets/img/tracker.jpg" alt="Рукописный трекер привычки в блокноте" />
+            <span class="club-card__num">03</span>
+            <h3>Привычки и&nbsp;дисциплина</h3>
+            <p>Трекер привычек, небольшие задания, режим сна и&nbsp;утренние ритуалы. Маленькие действия вместо идеального плана.</p>
+          </div>
+          <div class="club-card reveal">
+            <span class="club-card__num">04</span>
+            <h3>Медитации и&nbsp;осознанность</h3>
+            <p>Практики расслабления и&nbsp;внимания к&nbsp;себе, паузы и&nbsp;небольшие ритуалы восстановления.</p>
+          </div>
+          <div class="club-card reveal">
+            <span class="club-card__num">05</span>
+            <h3>Книги, подкасты, вдохновение</h3>
+            <p>Рекомендации книг, интересные подкасты, цитаты, идеи и&nbsp;личные находки автора.</p>
+          </div>
+          <div class="club-card club-card--img reveal">
+            <img src="assets/img/stretch-home.jpg" alt="Домашняя растяжка на ковре" />
+            <span class="club-card__num">06</span>
+            <h3>Челленджи и&nbsp;сообщество</h3>
+            <p>Тематические мини-челленджи, обмен опытом и&nbsp;поддерживающая атмосфера без соревнования и&nbsp;стыда.</p>
+          </div>
+        </div>
+
+        <div class="club__month reveal">
+          <h3 class="club__month-title">Как устроен первый месяц</h3>
+          <div class="club__weeks">
+            <div class="week">
+              <span class="week__lvl">уровень 1</span>
+              <h4>Перезагрузка</h4>
+              <p>Знакомство с&nbsp;собой: текущая точка, желания, намерения, первые небольшие действия.</p>
+            </div>
+            <div class="week">
+              <span class="week__lvl">уровень 2</span>
+              <h4>Энергия и&nbsp;привычки</h4>
+              <p>Движение, сон, утренние ритуалы и&nbsp;регулярность.</p>
+            </div>
+            <div class="week">
+              <span class="week__lvl">уровень 3</span>
+              <h4>Мышление и&nbsp;перемены</h4>
+              <p>Личные истории, рефлексия, убеждения и&nbsp;отношение к&nbsp;трудностям.</p>
+            </div>
+            <div class="week">
+              <span class="week__lvl">уровень 4</span>
+              <h4>Своя игра</h4>
+              <p>Личные правила, итоги месяца и&nbsp;план следующего хода.</p>
+            </div>
+          </div>
+          <p class="club__honest">
+            Честно: мы&nbsp;не&nbsp;обещаем «новую жизнь за&nbsp;месяц». Клуб — это пространство
+            для практики, поддержки и&nbsp;экспериментов. Результат зависит от&nbsp;твоей вовлечённости.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ БЛОК 5. АВТОР ============ -->
+    <section class="author section" id="author">
+      <div class="container author__grid">
+        <div class="author__visual reveal">
+          <figure class="author__photo">
+            <img src="assets/img/author.jpg" alt="Тася улыбается в камеру" />
+          </figure>
+          <div class="author__badge float-anim">
+            <img src="assets/img/profile.jpg" alt="" class="author__ava" />
+            <span>@tasia_kr</span>
+          </div>
+        </div>
+        <div class="author__content">
+          <p class="section__num reveal">04 — автор</p>
+          <h2 class="section__title reveal">Привет, я&nbsp;Тася</h2>
+          <div class="author__text reveal">
+            <p>
+              Живу в&nbsp;Красной Поляне, обожаю горы, движение и&nbsp;утренние зарядки —
+              делаю их больше года и&nbsp;до&nbsp;сих пор удивляюсь, как они меняют день.
+            </p>
+            <p>
+              Люблю трекеры привычек, дневники и&nbsp;планирование, путешествия и&nbsp;новые
+              впечатления. Сама прошла через перемены, смену деятельности и&nbsp;поиск своего
+              пути — и&nbsp;продолжаю этот путь, выстраивая онлайн-проект и&nbsp;показывая процесс.
+            </p>
+            <p>
+              «Жизнь как игра» — продолжение моего личного блога. Я&nbsp;не&nbsp;изображаю
+              человека, у&nbsp;которого всё получается идеально. Я&nbsp;делюсь тем, что реально
+              пробую сама: что работает, что нет, и&nbsp;как относиться к&nbsp;себе бережнее,
+              не&nbsp;теряя интереса к&nbsp;жизни.
+            </p>
+            <p class="author__disclaimer">
+              Это авторское пространство личного опыта, а&nbsp;не&nbsp;медицинская
+              или психотерапевтическая услуга. С&nbsp;серьёзными запросами —
+              к&nbsp;профильным специалистам.
+            </p>
+          </div>
+          <div class="author__cta reveal">
+            <a href="https://www.instagram.com/tasia_kr" target="_blank" rel="noopener" class="link-arrow">
+              Мой Instagram <span>→</span>
+            </a>
+            <a href="https://t.me/tasiakr" target="_blank" rel="noopener" class="link-arrow">
+              Открытый канал <span>→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ БЛОК 6. ФОРМАТЫ ============ -->
+    <section class="formats section section--tint" id="formats">
+      <div class="container">
+        <p class="section__num reveal">05 — форматы участия</p>
+        <h2 class="section__title reveal">Выбери свой способ <em>войти в&nbsp;игру</em></h2>
+
+        <div class="formats__grid">
+          <!-- Клуб -->
+          <article class="format-card format-card--main reveal">
+            <div class="format-card__tag">основной формат</div>
+            <h3 class="format-card__title">Закрытый клуб «Жизнь как игра»</h3>
+            <p class="format-card__dates">первый поток · 1–31&nbsp;января</p>
+            <div class="format-card__price">
+              <span class="format-card__sum">2&nbsp;490&nbsp;₽</span>
+              <span class="format-card__per">/ месяц</span>
+            </div>
+            <ul class="format-card__list">
+              <li>закрытое Telegram-пространство с&nbsp;материалами и&nbsp;практиками</li>
+              <li>зарядки, комплексы и&nbsp;растяжка для дома</li>
+              <li>трекер привычек и&nbsp;небольшие задания</li>
+              <li>авторские аудио, медитации и&nbsp;подборки книг</li>
+              <li>мини-челленджи и&nbsp;поддержка сообщества</li>
+              <li>программа месяца: 4&nbsp;уровня от&nbsp;перезагрузки до&nbsp;своих правил</li>
+            </ul>
+            <a href="https://t.me/tasia_kr" target="_blank" rel="noopener" class="btn btn--yellow btn--lg btn--block">
+              Вступить в клуб <span class="btn__arrow">→</span>
+            </a>
+            <p class="format-card__hint">напиши мне в&nbsp;Telegram — расскажу детали и&nbsp;как присоединиться</p>
+          </article>
+
+          <!-- Индивидуально -->
+          <article class="format-card reveal">
+            <div class="format-card__tag format-card__tag--dark">личная работа</div>
+            <h3 class="format-card__title">Индивидуальное сопровождение</h3>
+            <p class="format-card__dates">1&nbsp;месяц личной работы с&nbsp;твоими задачами</p>
+            <div class="format-card__price">
+              <span class="format-card__sum format-card__sum--small">стоимость уточняется</span>
+            </div>
+            <ul class="format-card__list">
+              <li>стартовая встреча и&nbsp;формулировка запроса</li>
+              <li>личные цели и&nbsp;план на&nbsp;месяц</li>
+              <li>регулярные созвоны и&nbsp;поддержка в&nbsp;переписке</li>
+              <li>работа с&nbsp;привычками и&nbsp;регулярностью под твою жизнь</li>
+              <li>итоговая встреча и&nbsp;план дальнейших шагов</li>
+            </ul>
+            <a href="https://t.me/tasia_kr" target="_blank" rel="noopener" class="btn btn--dark btn--lg btn--block">
+              Оставить заявку <span class="btn__arrow">→</span>
+            </a>
+            <p class="format-card__hint">количество мест ограничено — напиши, и&nbsp;обсудим формат</p>
+          </article>
+        </div>
+
+        <!-- Прогрев: бесплатный канал -->
+        <div class="free-channel reveal">
+          <div class="free-channel__text">
+            <h3>Пока не&nbsp;готова вступить в&nbsp;клуб?</h3>
+            <p>
+              Загляни в&nbsp;открытый канал — там бесплатная большая утренняя зарядка,
+              практики, личные аудио и&nbsp;польза на&nbsp;каждый день. Познакомимся ближе,
+              а&nbsp;дальше сама решишь, твоя ли это игра.
+            </p>
+          </div>
+          <a href="https://t.me/tasiakr" target="_blank" rel="noopener" class="btn btn--dark btn--lg free-channel__btn">
+            Забрать зарядку в&nbsp;канале <span class="btn__arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ БЛОК 7. КАК ВСЁ УСТРОЕНО ============ -->
+    <section class="how section">
+      <div class="container">
+        <p class="section__num reveal">06 — маршрут</p>
+        <h2 class="section__title reveal">Как всё устроено</h2>
+        <div class="how__path">
+          <div class="step reveal">
+            <span class="step__dot">1</span>
+            <h4>Выбираешь формат</h4>
+            <p>клуб или индивидуальное сопровождение</p>
+          </div>
+          <div class="step reveal">
+            <span class="step__dot">2</span>
+            <h4>Пишешь мне в&nbsp;Telegram</h4>
+            <p>отвечу, расскажу детали и&nbsp;условия оплаты</p>
+          </div>
+          <div class="step reveal">
+            <span class="step__dot">3</span>
+            <h4>Получаешь доступ</h4>
+            <p>в закрытое Telegram-пространство</p>
+          </div>
+          <div class="step reveal">
+            <span class="step__dot">4</span>
+            <h4>Делаешь первый ход</h4>
+            <p>знакомишься с&nbsp;материалами и&nbsp;начинаешь свой маршрут</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ INSTAGRAM-ПОЛОСА ============ -->
+    <section class="insta section section--tint">
+      <div class="container">
+        <p class="section__num reveal">✦ вживую</p>
+        <h2 class="section__title reveal">Больше личных историй — в&nbsp;Instagram</h2>
+        <div class="insta__strip reveal">
+          <a href="https://www.instagram.com/tasia_kr" target="_blank" rel="noopener" class="insta__item"><img src="assets/img/post01.jpg" alt="Пост Таси в Instagram" loading="lazy" /></a>
+          <a href="https://www.instagram.com/tasia_kr" target="_blank" rel="noopener" class="insta__item"><img src="assets/img/post02.jpg" alt="Пост Таси в Instagram" loading="lazy" /></a>
+          <a href="https://www.instagram.com/tasia_kr" target="_blank" rel="noopener" class="insta__item"><img src="assets/img/post06.jpg" alt="Пост Таси в Instagram" loading="lazy" /></a>
+          <a href="https://www.instagram.com/tasia_kr" target="_blank" rel="noopener" class="insta__item"><img src="assets/img/post04.jpg" alt="Пост Таси в Instagram" loading="lazy" /></a>
+          <a href="https://www.instagram.com/tasia_kr" target="_blank" rel="noopener" class="insta__item"><img src="assets/img/post11.jpg" alt="Пост Таси в Instagram" loading="lazy" /></a>
+          <a href="https://www.instagram.com/tasia_kr" target="_blank" rel="noopener" class="insta__item"><img src="assets/img/post03.jpg" alt="Пост Таси в Instagram" loading="lazy" /></a>
+        </div>
+        <div class="insta__cta reveal">
+          <a href="https://www.instagram.com/tasia_kr" target="_blank" rel="noopener" class="link-arrow">
+            @tasia_kr — спорт, привычки, мотивация и&nbsp;горы <span>→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ БЛОК 8. FAQ ============ -->
+    <section class="faq section" id="faq">
+      <div class="container container--narrow">
+        <p class="section__num reveal">07 — вопросы</p>
+        <h2 class="section__title reveal">Частые вопросы</h2>
+        <div class="faq__list">
+          <details class="faq__item reveal">
+            <summary>Нужно ли быть спортивным человеком?<span class="faq__plus">+</span></summary>
+            <div class="faq__answer"><p>Нет. Комплексы простые и&nbsp;подходят для дома, без инвентаря и&nbsp;подготовки. Идея не&nbsp;в&nbsp;рекордах, а&nbsp;в&nbsp;регулярности и&nbsp;приятном движении.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary>Сколько времени нужно уделять клубу?<span class="faq__plus">+</span></summary>
+            <div class="faq__answer"><p>Всё построено вокруг маленьких действий: зарядка утром, короткие практики и&nbsp;задания. Можно участвовать в&nbsp;своём темпе — материалы остаются в&nbsp;пространстве клуба.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary>Подойдёт ли клуб новичку?<span class="faq__plus">+</span></summary>
+            <div class="faq__answer"><p>Да, клуб как раз для тех, кто хочет начать, но&nbsp;не&nbsp;знает с&nbsp;чего. Первая неделя посвящена мягкому входу и&nbsp;знакомству с&nbsp;собой.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary>Можно ли участвовать мужчинам и&nbsp;женщинам?<span class="faq__plus">+</span></summary>
+            <div class="faq__answer"><p>Да, клуб открыт для всех, кому близка философия проекта.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary>На какой срок предоставляется доступ?<span class="faq__plus">+</span></summary>
+            <div class="faq__answer"><p>Участие устроено помесячно: первый поток идёт с&nbsp;1&nbsp;по&nbsp;31&nbsp;января. Условия продления следующих месяцев я&nbsp;анонсирую в&nbsp;канале.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary>Где будут проходить занятия и публикации?<span class="faq__plus">+</span></summary>
+            <div class="faq__answer"><p>Всё проходит в&nbsp;закрытом Telegram-пространстве: материалы, практики и&nbsp;активности собраны там, чтобы было удобно с&nbsp;телефона.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary>Чем клуб отличается от индивидуального сопровождения?<span class="faq__plus">+</span></summary>
+            <div class="faq__answer"><p>Клуб — это среда, материалы и&nbsp;поддержка сообщества. Индивидуальное сопровождение — личная работа со&nbsp;мной под твои конкретные задачи: встречи, созвоны и&nbsp;персональный план.</p></div>
+          </details>
+          <details class="faq__item reveal">
+            <summary>Как оплатить участие?<span class="faq__plus">+</span></summary>
+            <div class="faq__answer"><p>Напиши мне в&nbsp;Telegram <a href="https://t.me/tasia_kr" target="_blank" rel="noopener">@tasia_kr</a> — расскажу актуальный способ оплаты и&nbsp;выдам доступ.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ БЛОК 9. ФИНАЛЬНЫЙ ПРИЗЫВ ============ -->
+    <section class="final section--dark">
+      <div class="container final__inner">
+        <p class="handwritten handwritten--light reveal">не жди понедельника</p>
+        <h2 class="final__title reveal">
+          Не&nbsp;жди идеального момента, чтобы начать уделять время себе.
+          <em>Сделай первый ход.</em>
+        </h2>
+        <div class="final__cta reveal">
+          <a href="https://t.me/tasia_kr" target="_blank" rel="noopener" class="btn btn--yellow btn--lg">
+            Присоединиться к «Жизнь как игра» <span class="btn__arrow">→</span>
+          </a>
+          <a href="https://t.me/tasiakr" target="_blank" rel="noopener" class="btn btn--ghost-light btn--lg">
+            Сначала заглянуть в канал
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ ФУТЕР ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="logo__mark">✦</span> Жизнь как игра
+        <p class="footer__tag">Пробуй. Исследуй. Меняй правила своей игры.</p>
+      </div>
+      <div class="footer__links">
+        <a href="https://t.me/tasia_kr" target="_blank" rel="noopener">Telegram — лично</a>
+        <a href="https://t.me/tasiakr" target="_blank" rel="noopener">Открытый канал</a>
+        <a href="https://www.instagram.com/tasia_kr" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="container footer__legal">
+      <p>© <span id="year">2026</span> «Жизнь как игра». Авторский проект личного опыта — не является медицинской или психологической услугой.</p>
+    </div>
+  </footer>
+
+  <!-- Липкая кнопка на мобильных -->
+  <a href="https://t.me/tasia_kr" target="_blank" rel="noopener" class="sticky-cta btn btn--yellow" id="stickyCta">
+    Вступить в клуб <span class="btn__arrow">→</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
